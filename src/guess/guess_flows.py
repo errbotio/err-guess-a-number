@@ -2,7 +2,7 @@ from errbot import FLOW_END, BotFlow, FlowRoot, botflow
 
 
 class GuessFlows(BotFlow):
-    """Conversation flows related to polls"""
+    """Conversation flows for the guess-a-number game."""
 
     @botflow
     def guess(self, flow: FlowRoot):
