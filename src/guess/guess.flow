@@ -6,4 +6,7 @@ Module = guess_flows
 Description = Example of flows with re_botcmd
 
 [Python]
-Version = 2+
+Version = 3
+
+[Errbot]
+min = 6.1.0

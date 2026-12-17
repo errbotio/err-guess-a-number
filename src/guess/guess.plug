@@ -6,4 +6,7 @@ Module = guess
 Description = Example of errbot flows
 
 [Python]
-Version = 2+
+Version = 3
+
+[Errbot]
+min = 6.1.0
